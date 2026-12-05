@@ -1,10 +1,11 @@
 Const,Your Rating,Date Rated,Title,Original Title,URL,Title Type,IMDb Rating,Runtime (mins),Year,Genres,Release Date,Directors
-tt29611136,5,2026-11-26,Wicker,Wicker,https://www.imdb.com/title/tt29611136,Movie,7.4,105,2026,"Comedy, Fantasy, Romance, Drama",2026-10-30,"Alex Huston Fischer,Eleanor Wilson"
-tt37510326,5,2026-11-25,The Social Reckoning,The Social Reckoning,https://www.imdb.com/title/tt37510326,Movie,6.6,112,2026,"Biography, Drama, Thriller",2026-10-09,Aaron Sorkin
-tt45368240,8,2026-11-25,You Can See Everything,You Can See Everything,https://www.imdb.com/title/tt45368240,Movie,8.9,174,2026,"Documentary, Biography, Comedy, Crime",2026-10-16,"Nathan Fielder,Lance Oppenheim"
+tt35856037,5,2026-12-05,Your Mother Your Mother Your Mother,Your Mother Your Mother Your Mother,https://www.imdb.com/title/tt35856037,Movie,6.6,112,2026,"Action, Crime, Drama, Thriller",2026-10-09,Bassam Tariq
+tt29611136,5,2026-11-26,Wicker,Wicker,https://www.imdb.com/title/tt29611136,Movie,7.3,105,2026,"Comedy, Fantasy, Romance, Drama",2026-10-30,"Alex Huston Fischer,Eleanor Wilson"
+tt37510326,5,2026-11-25,The Social Reckoning,The Social Reckoning,https://www.imdb.com/title/tt37510326,Movie,6.5,112,2026,"Biography, Drama, Thriller",2026-10-09,Aaron Sorkin
+tt45368240,8,2026-11-25,You Can See Everything,You Can See Everything,https://www.imdb.com/title/tt45368240,Movie,8.7,174,2026,"Documentary, Biography, Comedy, Crime",2026-10-16,"Nathan Fielder,Lance Oppenheim"
 tt7526136,6,2026-11-22,Heart of the Beast,Heart of the Beast,https://www.imdb.com/title/tt7526136,Movie,7.1,101,2026,"Action, Adventure, Drama, Thriller",2026-09-25,David Ayer
 tt24818230,4,2026-11-22,Madden,Madden,https://www.imdb.com/title/tt24818230,Movie,5.5,110,2026,"Biography, Sport, Drama, Comedy",2026-11-18,David O. Russell
-tt36415529,7,2026-11-19,Behemoth!,Behemoth!,https://www.imdb.com/title/tt36415529,Movie,7.2,124,2026,"Drama, Music",2026-12-04,Tony Gilroy
+tt36415529,7,2026-11-19,Behemoth!,Behemoth!,https://www.imdb.com/title/tt36415529,Movie,7.1,124,2026,"Drama, Music",2026-12-04,Tony Gilroy
 tt34206385,7,2026-11-18,Primetime,Primetime,https://www.imdb.com/title/tt34206385,Movie,6.8,109,2026,"Crime, Thriller, Drama, Biography, Comedy",2026-09-25,Lance Oppenheim
 tt34379051,5,2026-11-14,By Any Means,By Any Means,https://www.imdb.com/title/tt34379051,Movie,6.5,107,2026,"Crime, Thriller, Action",2026-09-04,Elegance Bratton
 tt21285562,6,2026-11-13,The Dog Stars,The Dog Stars,https://www.imdb.com/title/tt21285562,Movie,6.2,118,2026,"Sci-Fi, Thriller, Action",2026-08-28,Ridley Scott
@@ -19,9 +20,9 @@ tt11561116,4,2026-10-25,The Whisper Man,The Whisper Man,https://www.imdb.com/tit
 tt31049299,6,2026-10-25,Animals,Animals,https://www.imdb.com/title/tt31049299,Movie,5.7,106,2026,"Thriller, Action, Crime, Drama",2026-10-09,Ben Affleck
 tt34384900,5,2026-10-24,Love of Your Life,Love of Your Life,https://www.imdb.com/title/tt34384900,Movie,6.5,109,2026,"Drama, Romance",2026-10-14,Rachel Morrison
 tt0107286,5,2026-10-21,Judgment Night,Judgment Night,https://www.imdb.com/title/tt0107286,Movie,6.6,110,1993,"Drama, Crime, Thriller, Action",1993-10-15,Stephen Hopkins
-tt27369017,6,2026-10-14,Hope,Hopeu,https://www.imdb.com/title/tt27369017,Movie,6.5,157,2026,"Action, Horror, Sci-Fi, Thriller",2026-09-09,Na Hong-jin
+tt27369017,6,2026-10-14,Hope,Hopeu,https://www.imdb.com/title/tt27369017,Movie,6.5,157,2026,"Action, Horror, Sci-Fi, Thriller, Mystery",2026-09-09,Na Hong-jin
 tt34385689,7,2026-10-06,Paper Tiger,Paper Tiger,https://www.imdb.com/title/tt34385689,Movie,7.0,114,2026,"Crime, Drama, Thriller",2026-11-20,James Gray
-tt1756855,7,2026-10-05,Coyote vs. Acme,Coyote vs. Acme,https://www.imdb.com/title/tt1756855,Movie,7.3,103,2026,"Animation, Comedy, Family, Adventure, Fantasy",2026-08-28,Dave Green
+tt1756855,7,2026-10-05,Coyote vs. Acme,Coyote vs. Acme,https://www.imdb.com/title/tt1756855,Movie,7.2,103,2026,"Animation, Comedy, Family, Adventure, Fantasy",2026-08-28,Dave Green
 tt31450459,7,2026-10-02,Digger,Digger,https://www.imdb.com/title/tt31450459,Movie,7.5,128,2026,"Comedy, Drama",2026-10-02,Alejandro G. Iñárritu
 tt35538033,8,2026-09-27,Resident Evil,Resident Evil,https://www.imdb.com/title/tt35538033,Movie,7.4,94,2026,Horror,2026-09-18,Zach Cregger
 tt36629665,5,2026-09-26,Her Private Hell,Her Private Hell,https://www.imdb.com/title/tt36629665,Movie,4.5,110,2026,"Drama, Thriller, Sci-Fi, Crime, Horror",2026-07-24,Nicolas Winding Refn
@@ -29,7 +30,7 @@ tt32547691,7,2026-09-20,Pressure,Pressure,https://www.imdb.com/title/tt32547691,
 tt34895535,6,2026-09-20,Nimrods,Nimrods,https://www.imdb.com/title/tt34895535,Movie,6.5,107,2025,"Comedy, Music, Drama",2026-08-14,Lee Kirk
 tt36733913,7,2026-09-20,Everyone Is Lying to You for Money,Everyone Is Lying to You for Money,https://www.imdb.com/title/tt36733913,Movie,7.4,90,2025,Documentary,2025-11-16,Ben McKenzie
 tt0117965,6,2026-09-19,The Trigger Effect,The Trigger Effect,https://www.imdb.com/title/tt0117965,Movie,5.7,94,1996,"Drama, Thriller",1996-08-30,David Koepp
-tt27706593,5,2026-09-19,The Rivals of Amziah King,The Rivals of Amziah King,https://www.imdb.com/title/tt27706593,Movie,6.6,130,2025,"Crime, Thriller, Drama",2026-08-21,Andrew Patterson
+tt27706593,5,2026-09-19,The Rivals of Amziah King,The Rivals of Amziah King,https://www.imdb.com/title/tt27706593,Movie,6.5,130,2025,"Crime, Thriller, Drama",2026-08-21,Andrew Patterson
 tt28014327,3,2026-09-19,Mayday,Mayday,https://www.imdb.com/title/tt28014327,Movie,6.8,110,2026,"Action, Adventure, Comedy, Thriller",2026-09-04,"John Francis Daley,Jonathan Goldstein"
 tt32332915,5,2026-09-19,I Want Your Sex,I Want Your Sex,https://www.imdb.com/title/tt32332915,Movie,5.8,90,2026,"Comedy, Romance",2026-07-31,Gregg Araki
 tt33365126,6,2026-09-19,Carolina Caroline,Carolina Caroline,https://www.imdb.com/title/tt33365126,Movie,6.6,107,2025,"Crime, Romance, Thriller, Drama",2026-06-23,Adam Rehmeier
@@ -48,7 +49,7 @@ tt35672862,4,2026-08-12,Hokum,Hokum,https://www.imdb.com/title/tt35672862,Movie,
 tt34966562,6,2026-08-10,The Christophers,The Christophers,https://www.imdb.com/title/tt34966562,Movie,6.8,100,2025,"Comedy, Drama",2026-05-15,Steven Soderbergh
 tt33311069,6,2026-08-03,The Furious,Huo zhe yan,https://www.imdb.com/title/tt33311069,Movie,7.2,113,2025,"Action, Crime, Thriller",2026-06-12,Kenji Tanigaki
 tt0427340,5,2026-08-01,Masters of the Universe,Masters of the Universe,https://www.imdb.com/title/tt0427340,Movie,6.4,140,2026,"Action, Adventure, Fantasy, Sci-Fi",2026-06-05,Travis Knight
-tt22084616,6,2026-07-31,Spider-Man: Brand New Day,Spider-Man: Brand New Day,https://www.imdb.com/title/tt22084616,Movie,7.9,145,2026,"Adventure, Action",2026-07-31,Destin Daniel Cretton
+tt22084616,6,2026-07-31,Spider-Man: Brand New Day,Spider-Man: Brand New Day,https://www.imdb.com/title/tt22084616,Movie,7.8,145,2026,"Adventure, Action",2026-07-31,Destin Daniel Cretton
 tt15047880,5,2026-07-29,Disclosure Day,Disclosure Day,https://www.imdb.com/title/tt15047880,Movie,6.4,145,2026,"Sci-Fi, Thriller, Mystery, Action",2026-06-12,Steven Spielberg
 tt1333644,6,2026-07-25,In the Hand of Dante,In the Hand of Dante,https://www.imdb.com/title/tt1333644,Movie,4.9,150,2025,"Drama, Crime, Mystery, Thriller",2026-06-24,Julian Schnabel
 tt6723592,10,2026-07-24,Tenet,Tenet,https://www.imdb.com/title/tt6723592,Movie,7.3,150,2020,"Action, Sci-Fi, Thriller",2020-09-03,Christopher Nolan
@@ -121,14 +122,14 @@ tt39150111,4,2026-01-30,Zi,Zi,https://www.imdb.com/title/tt39150111,Movie,5.8,99
 tt37775809,4,2026-01-30,The Musical,The Musical,https://www.imdb.com/title/tt37775809,Movie,6.1,86,2026,Comedy,2026-01-25,Giselle Bonilla
 tt35504660,5,2026-01-30,Bedford Park,Bedford Park,https://www.imdb.com/title/tt35504660,Movie,6.6,117,2026,"Drama, Romance",2027,Stephanie Ahn
 tt38626943,5,2026-01-29,Carousel,Carousel,https://www.imdb.com/title/tt38626943,Movie,5.3,105,2026,"Drama, Romance, Comedy",2026-01-22,Rachel Lambert
-tt38579505,5,2026-01-29,Chasing Summer,Chasing Summer,https://www.imdb.com/title/tt38579505,Movie,6.2,91,2026,"Comedy, Drama, Romance",2027-04-16,Josephine Decker
+tt38579505,5,2026-01-29,Chasing Summer,Chasing Summer,https://www.imdb.com/title/tt38579505,Movie,6.1,91,2026,"Comedy, Drama, Romance",2027-04-16,Josephine Decker
 tt39163244,4,2026-01-29,The Best Summer,The Best Summer,https://www.imdb.com/title/tt39163244,Movie,6.8,82,2026,"Documentary, Biography, Music",2026-01-24,Tamra Davis
 tt39150080,1,2026-01-29,Ghost in the Machine,Ghost in the Machine,https://www.imdb.com/title/tt39150080,Movie,6.7,95,2026,Documentary,2026-01-26,Valerie Veatch
 tt6628920,8,2026-01-28,Idiots,Idiots,https://www.imdb.com/title/tt6628920,Movie,5.5,100,2026,"Comedy, Crime",2026-08-28,Macon Blair
 tt32321285,8,2026-01-28,Josephine,Josephine,https://www.imdb.com/title/tt32321285,Movie,8.0,120,2026,"Drama, Thriller, Crime",2026-12-04,Beth de Araújo
 tt10794054,8,2026-01-28,The Weight,The Weight,https://www.imdb.com/title/tt10794054,Movie,6.7,113,2026,"Action, Adventure, Thriller, Crime, Drama, Western",2026-09-18,Padraic McKinley
 tt36834010,7,2026-01-26,Gail Daughtry and the Celebrity Sex Pass,Gail Daughtry and the Celebrity Sex Pass,https://www.imdb.com/title/tt36834010,Movie,5.9,94,2026,Comedy,2026-07-10,David Wain
-tt34382912,7,2026-01-25,The Gallerist,The Gallerist,https://www.imdb.com/title/tt34382912,Movie,4.5,94,2026,"Thriller, Comedy, Crime",2026-12-04,Cathy Yan
+tt34382912,7,2026-01-25,The Gallerist,The Gallerist,https://www.imdb.com/title/tt34382912,Movie,5.3,94,2026,"Thriller, Comedy, Crime",2026-12-04,Cathy Yan
 tt34798706,4,2026-01-24,Extra Geography,Extra Geography,https://www.imdb.com/title/tt34798706,Movie,6.4,94,2026,"Drama, Comedy",2026-10-02,Molly Manners
 tt33296751,7,2026-01-24,Tuner,Tuner,https://www.imdb.com/title/tt33296751,Movie,7.2,107,2025,"Crime, Thriller, Drama, Music",2026-05-29,Daniel Roher
 tt36980182,5,2026-01-23,The Incomer,The Incomer,https://www.imdb.com/title/tt36980182,Movie,7.0,102,2026,"Comedy, Drama, Fantasy",2026-09-25,Louis Paxton
@@ -141,7 +142,7 @@ tt14142060,7,2026-01-14,Rental Family,Rental Family,https://www.imdb.com/title/t
 tt22740896,5,2026-01-11,People We Meet on Vacation,People We Meet on Vacation,https://www.imdb.com/title/tt22740896,Movie,6.6,117,2026,"Romance, Comedy",2026-01-09,Brett Haley
 tt22060498,5,2026-01-09,Mistress Dispeller,Mistress Dispeller,https://www.imdb.com/title/tt22060498,Movie,6.9,94,2024,"Documentary, Family",2025-10-24,Elizabeth Lo
 tt36491653,5,2026-01-09,It Was Just an Accident,Yek tasadof-e sadeh,https://www.imdb.com/title/tt36491653,Movie,7.4,103,2025,"Crime, Thriller, Drama, Mystery",2025-10-15,Jafar Panahi
-tt27977862,5,2026-01-08,Last Days,Last Days,https://www.imdb.com/title/tt27977862,Movie,5.0,120,2025,"Drama, Adventure, Biography",2025-10-24,Justin Lin
+tt27977862,5,2026-01-08,Last Days,Last Days,https://www.imdb.com/title/tt27977862,Movie,4.9,120,2025,"Drama, Adventure, Biography",2025-10-24,Justin Lin
 tt35520290,6,2026-01-08,The Baltimorons,The Baltimorons,https://www.imdb.com/title/tt35520290,Movie,6.9,101,2025,"Comedy, Drama, Romance",2025-09-05,Jay Duplass
 tt33350512,5,2026-01-08,100 Nights of Hero,100 Nights of Hero,https://www.imdb.com/title/tt33350512,Movie,5.9,91,2025,"Romance, Fantasy, Drama",2025-12-05,Julia Jackman
 tt31844586,6,2026-01-07,Sisu: Road to Revenge,Sisu 2,https://www.imdb.com/title/tt31844586,Movie,6.7,89,2025,"Action, War, Thriller",2025-11-21,Jalmari Helander
@@ -259,7 +260,7 @@ tt13286652,8,2025-06-13,"Good Night, and Good Luck","Good Night, and Good Luck."
 tt30253473,7,2025-06-13,Materialists,Materialists,https://www.imdb.com/title/tt30253473,Movie,6.2,116,2025,"Romance, Comedy, Drama",2025-06-13,Celine Song
 tt35396529,3,2025-06-06,Mountainhead,Mountainhead,https://www.imdb.com/title/tt35396529,Movie,5.4,108,2025,"Drama, Comedy",2025-05-31,Jesse Armstrong
 tt3566834,4,2025-06-02,A Minecraft Movie,A Minecraft Movie,https://www.imdb.com/title/tt3566834,Movie,5.5,101,2025,"Action, Adventure, Fantasy, Comedy, Family",2025-04-04,Jared Hess
-tt14674708,4,2025-06-02,Going Places,Going Places,https://www.imdb.com/title/tt14674708,Movie,4.0,102,2025,"Action, Comedy",2025-03-11,Max Chernov
+tt14674708,4,2025-06-02,Going Places,Going Places,https://www.imdb.com/title/tt14674708,Movie,4.1,102,2025,"Action, Comedy",2025-03-11,Max Chernov
 tt11001074,4,2025-06-01,Rust,Rust,https://www.imdb.com/title/tt11001074,Movie,5.8,139,2024,"Western, Drama",2025-05-02,Joel Souza
 tt32331377,5,2025-06-01,The Luckiest Man in America,The Luckiest Man in America,https://www.imdb.com/title/tt32331377,Movie,6.2,91,2024,"Biography, Comedy",2025-04-04,Samir Oliveros
 tt30840798,5,2025-05-30,The Phoenician Scheme,The Phoenician Scheme,https://www.imdb.com/title/tt30840798,Movie,6.6,101,2025,"Action, Comedy, Thriller, Crime, Drama",2025-06-06,Wes Anderson
@@ -269,10 +270,10 @@ tt30955489,4,2025-05-26,Until Dawn,Until Dawn,https://www.imdb.com/title/tt30955
 tt31434639,5,2025-05-26,Warfare,Warfare,https://www.imdb.com/title/tt31434639,Movie,7.1,95,2025,"War, Action, Drama",2025-04-11,"Alex Garland,Ray Mendoza"
 tt18108824,5,2025-05-25,The Friend,The Friend,https://www.imdb.com/title/tt18108824,Movie,6.4,119,2024,"Drama, Comedy",2025-04-04,"Scott McGehee,David Siegel"
 tt9603208,8,2025-05-23,Mission: Impossible - The Final Reckoning,Mission: Impossible - The Final Reckoning,https://www.imdb.com/title/tt9603208,Movie,7.1,169,2025,"Action, Thriller, Adventure",2025-05-23,Christopher McQuarrie
-tt9619824,4,2025-05-21,Final Destination: Bloodlines,Final Destination: Bloodlines,https://www.imdb.com/title/tt9619824,Movie,6.7,110,2025,"Horror, Thriller",2025-05-16,"Zach Lipovsky,Adam B. Stein"
+tt9619824,4,2025-05-21,Final Destination: Bloodlines,Final Destination: Bloodlines,https://www.imdb.com/title/tt9619824,Movie,6.7,110,2025,"Horror, Thriller, Comedy",2025-05-16,"Zach Lipovsky,Adam B. Stein"
 tt20214908,5,2025-05-04,Another Simple Favor,Another Simple Favor,https://www.imdb.com/title/tt20214908,Movie,5.3,120,2025,"Comedy, Thriller, Crime, Mystery",2025-05-01,Paul Feig
 tt13491834,5,2025-05-01,Sacramento,Sacramento,https://www.imdb.com/title/tt13491834,Movie,5.9,89,2024,Comedy,2025-04-10,Michael Angarano
-tt28443655,5,2025-04-30,Death of a Unicorn,Death of a Unicorn,https://www.imdb.com/title/tt28443655,Movie,5.8,107,2025,"Comedy, Horror, Fantasy, Thriller",2025-03-28,Alex Scharfman
+tt28443655,5,2025-04-30,Death of a Unicorn,Death of a Unicorn,https://www.imdb.com/title/tt28443655,Movie,5.8,107,2025,"Comedy, Horror, Fantasy, Thriller, Action",2025-03-28,Alex Scharfman
 tt32149847,6,2025-04-29,Drop,Drop,https://www.imdb.com/title/tt32149847,Movie,6.1,95,2025,"Thriller, Drama, Mystery",2025-04-11,Christopher Landon
 tt14123284,6,2025-04-28,Havoc,Havoc,https://www.imdb.com/title/tt14123284,Movie,5.6,107,2025,"Action, Thriller, Crime, Drama, Mystery",2025-04-25,Gareth Evans
 tt21987878,5,2025-04-27,Day of the Fight,Day of the Fight,https://www.imdb.com/title/tt21987878,Movie,6.9,108,2023,"Drama, Sport",2024-03-07,Jack Huston
@@ -320,7 +321,7 @@ tt21349688,5,2025-02-02,East of Wall,East of Wall,https://www.imdb.com/title/tt2
 tt34965625,5,2025-02-02,Prime Minister,Prime Minister,https://www.imdb.com/title/tt34965625,Movie,7.1,101,2025,Documentary,2025-09-30,"Lindsay Utz,Michelle Walshe"
 tt34963732,5,2025-02-02,Predators,Predators,https://www.imdb.com/title/tt34963732,Movie,6.7,96,2025,"Documentary, Crime, Thriller",2025-12-08,David Osit
 tt13650578,6,2025-02-02,Bubble & Squeak,Bubble & Squeak,https://www.imdb.com/title/tt13650578,Movie,5.3,95,2025,Comedy,2025-01-24,Evan Twohy
-tt31140176,5,2025-02-01,Sukkwan Island,Sukkwan Island,https://www.imdb.com/title/tt31140176,Movie,6.1,114,2025,Drama,2026-04-29,Vladimir de Fontenay
+tt31140176,5,2025-02-01,Sukkwan Island,Sukkwan Island,https://www.imdb.com/title/tt31140176,Movie,6.2,114,2025,Drama,2026-04-29,Vladimir de Fontenay
 tt26784676,4,2025-02-01,Sugar Babies,Sugar Babies,https://www.imdb.com/title/tt26784676,Movie,5.6,81,2025,Documentary,2025-01-27,Rachel Fleit
 tt29544916,3,2025-01-31,Obex,Obex,https://www.imdb.com/title/tt29544916,Movie,5.7,90,2025,"Sci-Fi, Horror, Fantasy",2026-03-09,Albert Birney
 tt33365660,2,2025-01-31,By Design,By Design,https://www.imdb.com/title/tt33365660,Movie,4.9,92,2025,"Drama, Sci-Fi, Comedy",2025-01-23,Amanda Kramer
@@ -534,7 +535,7 @@ tt26612950,6,2024-03-20,The Teachers' Lounge,Das Lehrerzimmer,https://www.imdb.c
 tt11057302,3,2024-03-17,Madame Web,Madame Web,https://www.imdb.com/title/tt11057302,Movie,4.1,116,2024,"Action, Thriller",2024-02-14,S.J. Clarkson
 tt15140278,4,2024-03-15,Coup de Chance,Coup de chance,https://www.imdb.com/title/tt15140278,Movie,6.4,93,2023,"Drama, Romance, Thriller, Comedy, Crime",2024-04-05,Woody Allen
 tt13097932,4,2024-03-15,One Life,One Life,https://www.imdb.com/title/tt13097932,Movie,7.5,109,2023,"Drama, Biography, History, War",2024-08-05,James Hawes
-tt0490215,8,2024-03-15,Silence,Silence,https://www.imdb.com/title/tt0490215,Movie,7.2,161,2016,"Drama, History",2017-01-13,Martin Scorsese
+tt0490215,8,2024-03-15,Silence,Silence,https://www.imdb.com/title/tt0490215,Movie,7.2,160,2016,"Drama, History",2017-01-13,Martin Scorsese
 tt23736044,5,2024-03-15,Monster,Kaibutsu,https://www.imdb.com/title/tt23736044,Movie,7.8,127,2023,"Drama, Thriller, Mystery",2023-11-22,Hirokazu Koreeda
 tt30007864,1,2024-03-15,The American Society of Magical Negroes,The American Society of Magical Negroes,https://www.imdb.com/title/tt30007864,Movie,3.9,104,2024,"Comedy, Fantasy",2024-03-15,Kobi Libii
 tt13452446,6,2024-03-14,Damsel,Damsel,https://www.imdb.com/title/tt13452446,Movie,6.1,110,2024,"Fantasy, Adventure, Action",2024-03-08,Juan Carlos Fresnadillo
@@ -588,7 +589,7 @@ tt26681810,2,2024-01-26,War Game,War Game,https://www.imdb.com/title/tt26681810,
 tt18363072,5,2024-01-26,The Royal Hotel,The Royal Hotel,https://www.imdb.com/title/tt18363072,Movie,5.7,91,2023,"Drama, Thriller",2023-10-06,Kitty Green
 tt30227076,5,2024-01-25,Black Box Diaries,Burakku bokkusu daiarîzu,https://www.imdb.com/title/tt30227076,Movie,7.5,102,2024,"Documentary, Crime",2025-12-12,Shiori Itō
 tt21375602,2,2024-01-25,Love Me,Love Me,https://www.imdb.com/title/tt21375602,Movie,5.1,92,2024,"Drama, Sci-Fi, Romance",2025-01-31,"Andrew Zuchero,Sam Zuchero"
-tt21740488,3,2024-01-25,Junk,Junk,https://www.imdb.com/title/tt21740488,Movie,5.3,99,2024,"Drama, Comedy",2026-10-23,Jack Begert
+tt21740488,3,2024-01-25,Junk,Junk,https://www.imdb.com/title/tt21740488,Movie,5.4,99,2024,"Drama, Comedy",2026-10-23,Jack Begert
 tt0165798,6,2024-01-25,Ghost Dog: The Way of the Samurai,Ghost Dog: The Way of the Samurai,https://www.imdb.com/title/tt0165798,Movie,7.5,116,1999,"Crime, Drama",2000-03-24,Jim Jarmusch
 tt8258502,4,2024-01-25,Foe,Foe,https://www.imdb.com/title/tt8258502,Movie,5.4,110,2023,"Thriller, Sci-Fi, Drama, Romance",2023-11-07,Garth Davis
 tt21823606,5,2024-01-25,A Real Pain,A Real Pain,https://www.imdb.com/title/tt21823606,Movie,7.0,90,2024,"Comedy, Drama",2024-11-15,Jesse Eisenberg
@@ -601,7 +602,7 @@ tt11908172,4,2024-01-23,The Kill Room,The Kill Room,https://www.imdb.com/title/t
 tt14160834,5,2024-01-22,Rustin,Rustin,https://www.imdb.com/title/tt14160834,Movie,6.5,106,2023,"Biography, Drama, History",2023-11-17,George C. Wolfe
 tt19637052,7,2024-01-21,Love Lies Bleeding,Love Lies Bleeding,https://www.imdb.com/title/tt19637052,Movie,6.6,104,2024,"Romance, Thriller, Crime, Mystery, Drama",2024-05-03,Rose Glass
 tt6166392,5,2024-01-20,Wonka,Wonka,https://www.imdb.com/title/tt6166392,Movie,6.9,116,2023,"Musical, Comedy, Adventure, Family, Fantasy, Drama",2023-12-15,Paul King
-tt14577874,8,2024-01-20,It's What's Inside,It's What's Inside,https://www.imdb.com/title/tt14577874,Movie,6.6,103,2024,"Comedy, Mystery, Sci-Fi, Thriller",2024-10-04,Greg Jardin
+tt14577874,8,2024-01-20,It's What's Inside,It's What's Inside,https://www.imdb.com/title/tt14577874,Movie,6.6,103,2024,"Comedy, Mystery, Sci-Fi, Thriller, Horror",2024-10-04,Greg Jardin
 tt26749327,5,2024-01-20,Brief History of a Family,Jia ting jian shi,https://www.imdb.com/title/tt26749327,Movie,6.6,100,2024,"Drama, Mystery, Thriller",2025-09-12,Lin Jianjie
 tt21942598,3,2024-01-19,Freaky Tales,Freaky Tales,https://www.imdb.com/title/tt21942598,Movie,6.2,107,2024,"Drama, Adventure, Comedy, Action, Crime, Music",2025-08-08,"Anna Boden,Ryan Fleck"
 tt30259532,4,2024-01-19,Girls State,Girls State,https://www.imdb.com/title/tt30259532,Movie,6.6,97,2024,Documentary,2024-04-05,"Amanda McBaine,Jesse Moss"
@@ -786,7 +787,7 @@ tt7645122,6,2023-05-01,Plus One,Plus One,https://www.imdb.com/title/tt7645122,Mo
 tt0092991,5,2023-04-30,Evil Dead II,Evil Dead II,https://www.imdb.com/title/tt0092991,Movie,7.6,84,1987,"Comedy, Horror",1987-03-13,Sam Raimi
 tt6718170,5,2023-04-28,The Super Mario Bros. Movie,The Super Mario Bros. Movie,https://www.imdb.com/title/tt6718170,Movie,7.0,92,2023,"Animation, Adventure, Family, Comedy, Fantasy",2023-04-05,"Aaron Horvath,Michael Jelenic,Pierre Leduc,Fabien Polack"
 tt0106308,6,2023-04-27,Army of Darkness,Army of Darkness,https://www.imdb.com/title/tt0106308,Movie,7.4,81,1992,"Comedy, Horror",1993-02-19,Sam Raimi
-tt15326988,4,2023-04-22,Ghosted,Ghosted,https://www.imdb.com/title/tt15326988,Movie,5.8,117,2023,"Action, Adventure, Romance, Comedy",2023-04-21,Dexter Fletcher
+tt15326988,4,2023-04-22,Ghosted,Ghosted,https://www.imdb.com/title/tt15326988,Movie,5.9,117,2023,"Action, Adventure, Romance, Comedy",2023-04-21,Dexter Fletcher
 tt14153080,6,2023-04-13,A Good Person,A Good Person,https://www.imdb.com/title/tt14153080,Movie,7.1,128,2023,Drama,2023-03-24,Zach Braff
 tt16419074,7,2023-04-13,Air,Air,https://www.imdb.com/title/tt16419074,Movie,7.4,111,2023,"Drama, Sport",2023-04-05,Ben Affleck
 tt15783426,5,2023-04-11,One Day as a Lion,One Day as a Lion,https://www.imdb.com/title/tt15783426,Movie,5.2,87,2023,"Thriller, Action, Comedy",2023-04-07,John Swab
@@ -1087,7 +1088,7 @@ tt14895716,6,2022-01-26,Something in the Dirt,Something in the Dirt,https://www.
 tt8595016,6,2022-01-26,My Old School,My Old School,https://www.imdb.com/title/tt8595016,Movie,7.1,104,2022,"Documentary, Biography",2022-07-29,Jono McLeod
 tt12655436,5,2022-01-26,Honk for Jesus. Save Your Soul.,Honk for Jesus. Save Your Soul.,https://www.imdb.com/title/tt12655436,Movie,5.3,106,2022,Comedy,2022-09-02,Adamma Ebo
 tt11818818,6,2022-01-26,God's Country,God's Country,https://www.imdb.com/title/tt11818818,Movie,5.6,102,2022,Thriller,2022-09-16,Julian Higgins
-tt14376344,6,2022-01-26,Cha Cha Real Smooth,Cha Cha Real Smooth,https://www.imdb.com/title/tt14376344,Movie,7.3,107,2022,"Drama, Comedy",2022-06-17,Cooper Raiff
+tt14376344,6,2022-01-26,Cha Cha Real Smooth,Cha Cha Real Smooth,https://www.imdb.com/title/tt14376344,Movie,7.2,107,2022,"Drama, Comedy",2022-06-17,Cooper Raiff
 tt16378396,5,2022-01-25,Every Day in Kaimuki,Every Day in Kaimuki,https://www.imdb.com/title/tt16378396,Movie,5.6,81,2022,"Drama, Music",2022-10-21,Alika Tengan
 tt9358052,4,2022-01-25,Knock Down the House,Knock Down the House,https://www.imdb.com/title/tt9358052,Movie,7.4,87,2019,Documentary,2019-05-01,Rachel Lears
 tt16378064,2,2022-01-25,To the End,To the End,https://www.imdb.com/title/tt16378064,Movie,3.3,94,2022,Documentary,2022-12-09,Rachel Lears
@@ -1272,7 +1273,7 @@ tt7808566,5,2021-08-01,Made for Love,Made for Love,https://www.imdb.com/title/tt
 tt9223870,8,2021-08-01,Woke,Woke,https://www.imdb.com/title/tt9223870,TV Series,6.7,25,2020,Comedy,2020-09-09,
 tt6156584,7,2021-08-01,Snowpiercer,Snowpiercer,https://www.imdb.com/title/tt6156584,TV Series,6.9,60,2020,"Action, Drama, Sci-Fi, Thriller",2020-05-17,
 tt12027034,8,2021-08-01,Middleditch & Schwartz,Middleditch & Schwartz,https://www.imdb.com/title/tt12027034,TV Series,8.5,50,2020,Comedy,2020-04-21,
-tt11921386,6,2021-08-01,Run This City,Run This City,https://www.imdb.com/title/tt11921386,TV Series,5.8,,2020,Short,2020-04-06,
+tt11921386,6,2021-08-01,Run This City,Run This City,https://www.imdb.com/title/tt11921386,TV Series,5.7,,2020,Short,2020-04-06,
 tt11823076,8,2021-08-01,Tiger King,Tiger King,https://www.imdb.com/title/tt11823076,TV Series,7.5,45,2020,"Documentary, Crime, Biography",2020-03-20,
 tt7157248,6,2021-08-01,The New Pope,The New Pope,https://www.imdb.com/title/tt7157248,TV Mini Series,8.0,60,2020,Drama,2020-01-13,
 tt8772296,8,2021-08-01,Euphoria,Euphoria,https://www.imdb.com/title/tt8772296,TV Series,8.1,60,2019,Drama,2019-06-16,
@@ -1319,7 +1320,7 @@ tt10482370,4,2021-08-01,The Third Day,The Third Day,https://www.imdb.com/title/t
 tt9848536,2,2021-08-01,We Are Who We Are,We Are Who We Are,https://www.imdb.com/title/tt9848536,TV Mini Series,7.3,60,2020,Drama,2020-09-14,
 tt12824922,8,2021-08-01,Long Way Up,Long Way Up,https://www.imdb.com/title/tt12824922,TV Series,8.2,,2020,"Documentary, Reality-TV, Adventure",2020-09-18,
 tt0425118,7,2021-08-01,I Know This Much Is True,I Know This Much Is True,https://www.imdb.com/title/tt0425118,TV Mini Series,8.1,60,2020,Drama,2020-05-10,
-tt12398140,6,2021-08-01,Losing Alice,Losing Alice,https://www.imdb.com/title/tt12398140,TV Mini Series,6.6,64,2020,"Drama, Romance, Thriller",2021-01-22,
+tt12398140,6,2021-08-01,Losing Alice,Losing Alice,https://www.imdb.com/title/tt12398140,TV Mini Series,6.5,64,2020,"Drama, Romance, Thriller",2021-01-22,
 tt2077823,5,2021-08-01,Perry Mason,Perry Mason,https://www.imdb.com/title/tt2077823,TV Series,7.6,60,2020,"Crime, Drama, History",2020-06-21,
 tt9814116,4,2021-08-01,Brave New World,Brave New World,https://www.imdb.com/title/tt9814116,TV Series,7.0,,2020,"Sci-Fi, Drama, Thriller",2020-07-15,
 tt1831804,5,2021-08-01,The Stand,The Stand,https://www.imdb.com/title/tt1831804,TV Mini Series,5.7,57,2020,"Adventure, Drama, Fantasy, Horror, Sci-Fi, Thriller",2020-12-17,
@@ -1350,7 +1351,7 @@ tt7829834,7,2021-08-01,My Next Guest Needs No Introduction with David Letterman,
 tt5788792,6,2021-08-01,The Marvelous Mrs. Maisel,The Marvelous Mrs. Maisel,https://www.imdb.com/title/tt5788792,TV Series,8.6,60,2017,"Comedy, Drama",2017-03-17,
 tt8134186,5,2021-08-01,Devs,Devs,https://www.imdb.com/title/tt8134186,TV Mini Series,7.6,51,2020,"Thriller, Sci-Fi, Drama, Mystery",2020-03-05,
 tt8550800,6,2021-08-01,The Outsider,The Outsider,https://www.imdb.com/title/tt8550800,TV Mini Series,7.6,60,2020,"Thriller, Crime, Drama, Mystery, Horror",2020-01-12,
-tt7049682,10,2021-08-01,Watchmen,Watchmen,https://www.imdb.com/title/tt7049682,TV Mini Series,8.2,60,2019,"Drama, Mystery, Sci-Fi, Crime",2019-10-20,
+tt7049682,10,2021-08-01,Watchmen,Watchmen,https://www.imdb.com/title/tt7049682,TV Mini Series,8.1,60,2019,"Drama, Mystery, Sci-Fi, Crime",2019-10-20,
 tt6517320,7,2021-08-01,Too Old to Die Young,Too Old to Die Young,https://www.imdb.com/title/tt6517320,TV Mini Series,7.3,76,2019,"Drama, Crime, Thriller",2019-06-14,
 tt8416494,7,2021-08-01,Doom Patrol,Doom Patrol,https://www.imdb.com/title/tt8416494,TV Series,7.7,60,2019,"Action, Adventure, Drama, Sci-Fi, Comedy, Mystery, Fantasy",2019-02-15,
 tt7008682,7,2021-08-01,Homecoming,Homecoming,https://www.imdb.com/title/tt7008682,TV Series,7.4,30,2018,"Drama, Thriller, Mystery",2018-11-02,
@@ -1656,7 +1657,7 @@ tt1838556,5,2020-12-16,Honest Thief,Honest Thief,https://www.imdb.com/title/tt18
 tt10808832,6,2020-12-16,Let Them All Talk,Let Them All Talk,https://www.imdb.com/title/tt10808832,Movie,6.1,113,2020,"Drama, Comedy",2020-12-10,Steven Soderbergh
 tt10530176,7,2020-12-15,The Call,Kol,https://www.imdb.com/title/tt10530176,Movie,7.1,112,2020,"Thriller, Mystery, Crime, Sci-Fi, Horror",2020-11-27,Chung-Hyun Lee
 tt0033467,7,2020-12-14,Citizen Kane,Citizen Kane,https://www.imdb.com/title/tt0033467,Movie,8.2,119,1941,"Drama, Mystery",1941-09-05,Orson Welles
-tt10919380,7,2020-12-14,Freaky,Freaky,https://www.imdb.com/title/tt10919380,Movie,6.4,102,2020,"Thriller, Horror, Comedy",2020-11-13,Christopher Landon
+tt10919380,7,2020-12-14,Freaky,Freaky,https://www.imdb.com/title/tt10919380,Movie,6.4,102,2020,"Thriller, Horror, Comedy, Crime",2020-11-13,Christopher Landon
 tt4633694,10,2020-12-13,Spider-Man: Into the Spider-Verse,Spider-Man: Into the Spider-Verse,https://www.imdb.com/title/tt4633694,Movie,8.4,117,2018,"Animation, Action, Sci-Fi, Adventure, Family, Fantasy",2018-12-14,"Bob Persichetti,Peter Ramsey,Rodney Rothman"
 tt10161886,3,2020-12-12,The Prom,The Prom,https://www.imdb.com/title/tt10161886,Movie,5.9,130,2020,"Musical, Comedy, Drama",2020-12-11,Ryan Murphy
 tt8522006,5,2020-12-09,Happiest Season,Happiest Season,https://www.imdb.com/title/tt8522006,Movie,6.6,102,2020,"Romance, Comedy",2020-11-25,Clea DuVall
@@ -2597,7 +2598,7 @@ tt0089767,6,2014-05-04,Pale Rider,Pale Rider,https://www.imdb.com/title/tt008976
 tt0114069,6,2014-05-04,Outbreak,Outbreak,https://www.imdb.com/title/tt0114069,Movie,6.6,128,1995,"Drama, Action, Thriller",1995-03-10,Wolfgang Petersen
 tt0120184,6,2014-05-04,Sphere,Sphere,https://www.imdb.com/title/tt0120184,Movie,6.1,134,1998,"Mystery, Sci-Fi, Thriller",1998-02-13,Barry Levinson
 tt0120888,6,2014-05-04,The Wedding Singer,The Wedding Singer,https://www.imdb.com/title/tt0120888,Movie,6.9,97,1998,"Music, Romance, Comedy",1998-02-13,Frank Coraci
-tt0107719,4,2014-05-04,The Nutcracker,The Nutcracker,https://www.imdb.com/title/tt0107719,Movie,6.0,92,1991,"Family, Fantasy, Music",1993-11-24,Emile Ardolino
+tt0107719,4,2014-05-04,The Nutcracker,The Nutcracker,https://www.imdb.com/title/tt0107719,Movie,5.9,92,1991,"Family, Fantasy, Music",1993-11-24,Emile Ardolino
 tt0093640,6,2014-05-04,No Way Out,No Way Out,https://www.imdb.com/title/tt0093640,Movie,7.1,114,1987,"Mystery, Action, Romance, Crime, Drama, Thriller",1987-08-14,Roger Donaldson
 tt0107688,6,2014-05-04,The Nightmare Before Christmas,The Nightmare Before Christmas,https://www.imdb.com/title/tt0107688,Movie,7.9,76,1993,"Animation, Musical, Family, Adventure, Fantasy",1993-10-29,Henry Selick
 tt0113972,6,2014-05-04,Nick of Time,Nick of Time,https://www.imdb.com/title/tt0113972,Movie,6.3,89,1995,"Drama, Crime, Action, Thriller",1995-11-22,John Badham
@@ -3182,7 +3183,7 @@ tt1226273,8,2014-05-04,Edge of Darkness,Edge of Darkness,https://www.imdb.com/ti
 tt1104733,4,2014-05-04,Hamlet 2,Hamlet 2,https://www.imdb.com/title/tt1104733,Movie,6.4,92,2008,"Comedy, Music",2008-08-27,Andrew Fleming
 tt0304669,4,2014-05-04,The Santa Clause 2,The Santa Clause 2,https://www.imdb.com/title/tt0304669,Movie,5.8,104,2002,"Family, Comedy, Fantasy",2002-11-01,Michael Lembeck
 tt0954327,6,2014-05-04,Demetri Martin. Person.,Demetri Martin. Person.,https://www.imdb.com/title/tt0954327,TV Special,7.7,42,2007,"Documentary, Comedy, Music",2007-01-14,Jaime Eliezer Karas
-tt0338459,4,2014-05-04,Spy Kids 3: Game Over,Spy Kids 3: Game Over,https://www.imdb.com/title/tt0338459,Movie,4.4,84,2003,"Sci-Fi, Family, Adventure, Comedy, Action",2003-07-25,Robert Rodriguez
+tt0338459,4,2014-05-04,Spy Kids 3: Game Over,Spy Kids 3: Game Over,https://www.imdb.com/title/tt0338459,Movie,4.5,84,2003,"Sci-Fi, Family, Adventure, Comedy, Action",2003-07-25,Robert Rodriguez
 tt0406650,6,2014-05-04,The Chumscrubber,The Chumscrubber,https://www.imdb.com/title/tt0406650,Movie,6.8,108,2005,"Drama, Comedy",2005-08-25,Arie Posin
 tt0221218,6,2014-05-04,The Glass House,The Glass House,https://www.imdb.com/title/tt0221218,Movie,5.8,106,2001,"Crime, Drama, Mystery, Thriller",2001-09-14,Daniel Sackheim
 tt0862846,6,2014-05-04,Sunshine Cleaning,Sunshine Cleaning,https://www.imdb.com/title/tt0862846,Movie,6.8,91,2008,"Comedy, Drama",2009-04-17,Christine Jeffs
@@ -3335,7 +3336,7 @@ tt0268995,6,2014-05-04,The Majestic,The Majestic,https://www.imdb.com/title/tt02
 tt0986233,4,2014-05-04,Hunger,Hunger,https://www.imdb.com/title/tt0986233,Movie,7.5,96,2008,"Drama, Biography, Thriller, Crime",2008-10-31,Steve McQueen
 tt0443706,10,2014-05-04,Zodiac,Zodiac,https://www.imdb.com/title/tt0443706,Movie,7.7,157,2007,"Drama, Thriller, Crime, Mystery",2007-03-02,David Fincher
 tt1164999,4,2014-05-04,Biutiful,Biutiful,https://www.imdb.com/title/tt1164999,Movie,7.4,148,2010,"Drama, Romance",2011-02-04,Alejandro G. Iñárritu
-tt0116136,4,2014-05-04,DragonHeart,Dragonheart,https://www.imdb.com/title/tt0116136,Movie,6.4,103,1996,"Adventure, Fantasy, Action",1996-05-31,Rob Cohen
+tt0116136,4,2014-05-04,DragonHeart,Dragonheart,https://www.imdb.com/title/tt0116136,Movie,6.5,103,1996,"Adventure, Fantasy, Action",1996-05-31,Rob Cohen
 tt0107808,6,2014-05-04,A Perfect World,A Perfect World,https://www.imdb.com/title/tt0107808,Movie,7.5,138,1993,"Crime, Thriller, Drama",1993-11-24,Clint Eastwood
 tt0286716,6,2014-05-04,Hulk,Hulk,https://www.imdb.com/title/tt0286716,Movie,5.7,138,2003,"Sci-Fi, Action",2003-06-20,Ang Lee
 tt0105046,6,2014-05-04,Of Mice and Men,Of Mice and Men,https://www.imdb.com/title/tt0105046,Movie,7.4,115,1992,"Western, Drama",1992-10-02,Gary Sinise
@@ -3831,7 +3832,7 @@ tt2024469,5,2014-05-04,Non-Stop,Non-Stop,https://www.imdb.com/title/tt2024469,Mo
 tt1234721,6,2014-05-04,RoboCop,RoboCop,https://www.imdb.com/title/tt1234721,Movie,6.1,117,2014,"Action, Sci-Fi, Thriller, Crime",2014-02-12,José Padilha
 tt2193215,4,2014-05-04,The Counselor,The Counselor,https://www.imdb.com/title/tt2193215,Movie,5.4,117,2013,"Thriller, Crime, Drama, Action, Adventure, Mystery",2013-10-25,Ridley Scott
 tt1392214,7,2014-05-04,Prisoners,Prisoners,https://www.imdb.com/title/tt1392214,Movie,8.2,153,2013,"Crime, Drama, Thriller, Mystery",2013-09-20,Denis Villeneuve
-tt1091191,7,2014-05-04,Lone Survivor,Lone Survivor,https://www.imdb.com/title/tt1091191,Movie,7.5,121,2013,"Action, Drama, War, Biography",2014-01-10,Peter Berg
+tt1091191,7,2014-05-04,Lone Survivor,Lone Survivor,https://www.imdb.com/title/tt1091191,Movie,7.4,121,2013,"Action, Drama, War, Biography",2014-01-10,Peter Berg
 tt0119210,6,2014-05-04,Switchback,Switchback,https://www.imdb.com/title/tt0119210,Movie,6.5,118,1997,"Crime, Thriller, Mystery",1997-10-31,Jeb Stuart
 tt1187064,8,2014-05-04,Triangle,Triangle,https://www.imdb.com/title/tt1187064,Movie,6.9,99,2009,"Thriller, Mystery, Sci-Fi, Fantasy",2009-10-16,Christopher Smith
 tt0120660,9,2014-05-04,Enemy of the State,Enemy of the State,https://www.imdb.com/title/tt0120660,Movie,7.3,132,1998,"Action, Thriller",1998-11-20,Tony Scott
@@ -3976,7 +3977,7 @@ tt1232207,1,2014-05-04,Capitalism: A Love Story,Capitalism: A Love Story,https:/
 tt0215129,6,2014-05-04,Road Trip,Road Trip,https://www.imdb.com/title/tt0215129,Movie,6.5,93,2000,Comedy,2000-05-19,Todd Phillips
 tt0175142,2,2014-05-04,Scary Movie,Scary Movie,https://www.imdb.com/title/tt0175142,Movie,6.3,88,2000,Comedy,2000-07-07,Keenen Ivory Wayans
 tt0101410,4,2014-05-04,Barton Fink,Barton Fink,https://www.imdb.com/title/tt0101410,Movie,7.6,116,1991,"Comedy, Thriller, Drama",1991-08-21,"Joel Coen,Ethan Coen"
-tt0063518,4,2014-05-04,Romeo and Juliet,Romeo and Juliet,https://www.imdb.com/title/tt0063518,Movie,7.5,138,1968,"Romance, Drama",1968-10-08,Franco Zeffirelli
+tt0063518,4,2014-05-04,Romeo and Juliet,Romeo and Juliet,https://www.imdb.com/title/tt0063518,Movie,7.6,138,1968,"Romance, Drama",1968-10-08,Franco Zeffirelli
 tt0062512,6,2014-05-04,You Only Live Twice,You Only Live Twice,https://www.imdb.com/title/tt0062512,Movie,6.8,117,1967,"Adventure, Thriller, Action",1967-06-13,Lewis Gilbert
 tt0048728,4,2014-05-04,To Catch a Thief,To Catch a Thief,https://www.imdb.com/title/tt0048728,Movie,7.3,106,1955,"Thriller, Drama, Romance, Mystery",1955-08-05,Alfred Hitchcock
 tt0066995,8,2014-05-04,Diamonds Are Forever,Diamonds Are Forever,https://www.imdb.com/title/tt0066995,Movie,6.5,120,1971,"Thriller, Adventure, Action",1971-12-17,Guy Hamilton
@@ -4137,7 +4138,7 @@ tt0120855,6,2014-05-04,Tarzan,Tarzan,https://www.imdb.com/title/tt0120855,Movie,
 tt0145531,4,2014-05-04,Stigmata,Stigmata,https://www.imdb.com/title/tt0145531,Movie,6.2,103,1999,"Mystery, Horror",1999-09-10,Rupert Wainwright
 tt0066769,6,2014-05-04,The Andromeda Strain,The Andromeda Strain,https://www.imdb.com/title/tt0066769,Movie,7.2,131,1971,"Thriller, Mystery, Sci-Fi",1971-03-12,Robert Wise
 tt0112346,6,2014-05-04,The American President,The American President,https://www.imdb.com/title/tt0112346,Movie,6.9,114,1995,"Romance, Drama, Comedy",1995-11-17,Rob Reiner
-tt0086879,6,2014-05-04,Amadeus,Amadeus,https://www.imdb.com/title/tt0086879,Movie,8.4,160,1984,"Drama, Music, Biography",1984-09-19,Miloš Forman
+tt0086879,6,2014-05-04,Amadeus,Amadeus,https://www.imdb.com/title/tt0086879,Movie,8.4,180,1984,"Drama, Music, Biography",1984-09-19,Miloš Forman
 tt0181316,6,2014-05-04,Blue Streak,Blue Streak,https://www.imdb.com/title/tt0181316,Movie,6.4,93,1999,"Crime, Thriller, Comedy, Action",1999-09-17,Les Mayfield
 tt0164181,6,2014-05-04,Stir of Echoes,Stir of Echoes,https://www.imdb.com/title/tt0164181,Movie,6.9,99,1999,"Mystery, Thriller, Horror",1999-09-10,David Koepp
 tt0120657,6,2014-05-04,The 13th Warrior,The 13th Warrior,https://www.imdb.com/title/tt0120657,Movie,6.6,102,1999,"History, Adventure, Action",1999-08-27,John McTiernan
